@@ -21,3 +21,8 @@ runtime.GOMAXPROCS(runtime.NumCPU()-1)
 dl := flush.New("https://zdt3476.github.io/background/resume-no20.pdf", 20, "D:\\")
 dl.Start()
 ```
+
+### License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
